@@ -14,6 +14,12 @@
 
 Calmfolio is a quiet, responsive one-page portfolio for developers, designers, writers, content creators, podcasters, and other digital makers. It is the first open-source template from **awekh studio** and is intentionally easy to understand, customize, and publish.
 
+## Preview
+
+| Desktop | Mobile |
+| --- | --- |
+| ![Calmfolio desktop preview](preview/calmfolio-desktop.jpg) | ![Calmfolio mobile preview](preview/calmfolio-mobile.png) |
+
 ## Features
 
 - Semantic single-page HTML structure
@@ -71,7 +77,7 @@ calmfolio/
 ├── preview/
 │   ├── calmfolio-cover.jpg
 │   ├── calmfolio-desktop.jpg
-│   └── calmfolio-mobile.jpg
+│   └── calmfolio-mobile.png
 ├── .editorconfig
 ├── .gitignore
 ├── 404.html
@@ -120,7 +126,7 @@ Update the metadata in the `<head>` of `index.html`. Comments identify the canon
 The images in `preview/` are release placeholders. Replace them while keeping these filenames:
 
 - `calmfolio-desktop.jpg` — suggested desktop screenshot
-- `calmfolio-mobile.jpg` — suggested mobile screenshot
+- `calmfolio-mobile.png` — suggested mobile screenshot
 - `calmfolio-cover.jpg` — suggested 1200 × 630 px social and README cover
 
 ## Deployment
@@ -177,4 +183,4 @@ Calmfolio is available under the [MIT License](LICENSE).
 
 ## Credits
 
-Designed and maintained by [awekh studio](https://github.com/awekhstudio).
+Designed and maintained by [@awekhstudio](https://ast.web.id).
